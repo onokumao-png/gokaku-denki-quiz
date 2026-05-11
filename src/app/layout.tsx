@@ -12,7 +12,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const SITE_URL = "https://denki-quiz.vercel.app";
+const SITE_URL = "https://gokaku-denki-quiz.vercel.app";
 
 // ── SEO + AIO メタデータ ──
 export const metadata: Metadata = {

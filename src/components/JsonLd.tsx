@@ -3,7 +3,7 @@
  * Next.js App Router Server Component として動作
  */
 
-const SITE_URL = "https://denki-quiz.vercel.app";
+const SITE_URL = "https://gokaku-denki-quiz.vercel.app";
 
 const webAppData = JSON.stringify({
   "@context": "https://schema.org",
